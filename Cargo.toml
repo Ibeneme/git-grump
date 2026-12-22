@@ -1,0 +1,18 @@
+[package]
+name = "git-grump"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Grades your git commit messages, and grumbles about the bad ones."
+license = "MIT"
+authors = ["Ibeneme Ikenna"]
+repository = "https://github.com/Ibeneme/git-grump"
+readme = "README.md"
+keywords = ["git", "commit", "lint", "cli", "ci"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+
+[profile.release]
+strip = true
+lto = true
