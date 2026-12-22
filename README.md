@@ -107,6 +107,15 @@ The list of vague words is English only. The other checks work in any language.
 | 1 | Score below the minimum |
 | 2 | Something went wrong, such as not being in a git repository |
 
+## Related tools
+
+- [envowed](https://github.com/Ibeneme/envowed) finds undocumented environment variables
+- [casetrap](https://github.com/Ibeneme/casetrap) finds file name case mistakes that break on Linux
+- [git-stray](https://github.com/Ibeneme/git-stray) finds work that exists only on your computer
+- [git-heavy](https://github.com/Ibeneme/git-heavy) finds what makes a repository big
+- [localegap](https://github.com/Ibeneme/localegap) finds missing translations
+- [mdsnag](https://github.com/Ibeneme/mdsnag) finds broken links in Markdown
+
 ## Contributing
 
 Bug reports, new rules and better grumbles are welcome. Before opening a pull request, run:
